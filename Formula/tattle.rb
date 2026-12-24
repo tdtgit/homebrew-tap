@@ -5,11 +5,11 @@
 class Tattle < Formula
   desc "Launch a command and report its network activity"
   homepage "https://github.com/tdtgit/tattle"
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
-    url "https://github.com/tdtgit/tattle/releases/download/v0.2.1/tattle_0.2.1_darwin_all.tar.gz"
-    sha256 "6b5e7ca3da0717188891a85e852c713c459168b02dfb3c5b96c17bdd8c848a4e"
+    url "https://github.com/tdtgit/tattle/releases/download/v0.3.0/tattle_0.3.0_darwin_all.tar.gz"
+    sha256 "50c842257818cef5c5280cd84dd563ff1eba3ccc4bedbd8354622a9b48027440"
 
     define_method(:install) do
       bin.install "tattle"
@@ -18,15 +18,15 @@ class Tattle < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tdtgit/tattle/releases/download/v0.2.1/tattle_0.2.1_linux_amd64.tar.gz"
-      sha256 "fa85798f8526f40a3c62afa32970ffc4199351fbc6e2a19539b4111aed79780a"
+      url "https://github.com/tdtgit/tattle/releases/download/v0.3.0/tattle_0.3.0_linux_amd64.tar.gz"
+      sha256 "6599be9ff3fcf2c7d15864c91943179f41eedf6bf9f8483a57c7c4f71b07a39b"
       define_method(:install) do
         bin.install "tattle"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tdtgit/tattle/releases/download/v0.2.1/tattle_0.2.1_linux_arm64.tar.gz"
-      sha256 "9bf7dd504f251fb332326e4f5655f79f00abdb9afd38adec232d04ee66692392"
+      url "https://github.com/tdtgit/tattle/releases/download/v0.3.0/tattle_0.3.0_linux_arm64.tar.gz"
+      sha256 "8156a84eabbd75abdb70c686f4391f20c58767ed9469969a92a6fcca0393ae72"
       define_method(:install) do
         bin.install "tattle"
       end
